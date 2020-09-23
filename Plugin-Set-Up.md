@@ -50,4 +50,9 @@ Once the plugin has been declared its use can be configured in the `<plugins>` s
   </plugins>
 </build>
 ```
-Please see the [[Goals]] page for a summary of the different goals which are supported by this plugin.
+
+# Next Steps
+
+See [[Authentication]] page for details about configuring usernames/passwords for accessing your Jira service.
+
+See the [[Goals]] page for a summary of the different goals which are supported by this plugin.

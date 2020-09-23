@@ -8,8 +8,8 @@ _Note: this goal will automatically **remove** the "-SNAPSHOT" suffix from any v
 
 As well as the configuration parameters described on the [[Common Configuration Options]] page, the following configuration options are available for the create-new-version goal:
 
-| Parameter | Description | Default |
-|-----------|-------------|---------|
+| Parameter | Description | Default Value |
+|-----------|-------------|---------------|
 | `<versionDescription>` | Description which will be applied to the version if it is created | `${project.name}` | 
 | `<finalName>` | Name of the version to be created | `${project.build.finalName}` |
 | `<finalNameUsedForVersion>` | Boolean controlling whether the finalName should be used for the fixVersion | false |

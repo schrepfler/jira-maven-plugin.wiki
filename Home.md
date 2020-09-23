@@ -7,5 +7,5 @@ This Maven plugin allows the manipulation of Atlassian Jira fixVersions within t
 In order to use this plugin you should read the following content:
 
 * [[Plugin Set Up]] : provides details of the pre-requisites required to use the plugin.
-* Goals : provides an overview of the different goals which this plugin supports and links to the specific configuration options for each goal
-* Extending the plugin : provides details on how you might go about extending the plugin to meet your own specific needs
+* [[Goals]] : provides an overview of the different goals which this plugin supports and links to the specific configuration options for each goal
+* [[Extending the plugin]] : provides details on how you might go about extending the plugin to meet your own specific needs

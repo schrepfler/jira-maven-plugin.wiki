@@ -12,4 +12,4 @@ In order to use this plugin you should read the following content:
 * [[Authentication|2. Authentication]] : provides details of how to configure your user credentials for accessing Jira
 * [[Goals|3. Goals]] : provides an overview of the different goals which this plugin supports and links to the specific configuration options for each goal
 
-For more advanced use you can see how it can be [[used alongside the maven-release-plugin]].
+For more advanced use you can see how it can be [[used alongside the maven-release-plugin|Use with the maven release plugin]].

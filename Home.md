@@ -4,6 +4,8 @@ This Maven plugin allows the manipulation of Atlassian Jira fixVersions within t
 
 **This Maven plugin makes use of Atlassian's Jira REST client libraries. These libraries only support Java versions greater than Java 8; therefore this plugin also only supports Java 8 and beyond.**
 
+# Using this plugin
+
 In order to use this plugin you should read the following content:
 
 * [[Plugin Set Up|1. Plugin Set Up]] : provides details of the pre-requisites required to use the plugin.

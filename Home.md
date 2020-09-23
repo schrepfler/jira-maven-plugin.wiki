@@ -6,7 +6,7 @@ This Maven plugin allows the manipulation of Atlassian Jira project fixVersions 
 
 # Using the jira-maven-plugin
 
-In order to use this plugin you should read the following content:
+To learn how to use this plugin you should read the following content:
 
 * [[Plugin Set Up|1. Plugin Set Up]] : provides details of the pre-requisites required to use the plugin.
 * [[Authentication|2. Authentication]] : provides details of how to configure your user credentials for accessing Jira

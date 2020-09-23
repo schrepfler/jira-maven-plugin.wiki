@@ -1,4 +1,4 @@
-# Jira Maven Plugin
+# Introduction
 
 This Maven plugin allows the manipulation of Atlassian Jira fixVersions within the project associated with the built component.
 

@@ -1,15 +1,13 @@
-# Introduction
+# The documentation has moved
 
-This Maven plugin allows the manipulation of Atlassian Jira project fixVersions within the project associated with the built component.
+**The jira-maven-plugin documentation is now at <https://schrepfler.github.io/jira-maven-plugin/>.**
 
-**This Maven plugin makes use of Atlassian's Jira REST client libraries. These libraries only support Java versions greater than Java 21; therefore this plugin also only supports Java 21 and beyond.**
+It covers the current releases (Java 21+ / 25+, Jira Cloud and Data Center tokens, release-note columns and
+grouping) and has a reference page for every goal, generated from the code. These wiki pages describe 0.9.x
+and are no longer updated.
 
-# Using the jira-maven-plugin
-
-To learn how to use this plugin you should read the following content:
-
-* [[Plugin Set Up|1. Plugin Set Up]] : provides details of the pre-requisites required to use the plugin.
-* [[Authentication|2. Authentication]] : provides details of how to configure your user credentials for accessing Jira
-* [[Goals|3. Goals]] : provides an overview of the different goals which this plugin supports and links to the specific configuration options for each goal
-
-For more advanced use you can see how it can be [[used alongside the maven-release-plugin|Use with the maven release plugin]].
+- [Usage](https://schrepfler.github.io/jira-maven-plugin/usage.html)
+- [Authentication](https://schrepfler.github.io/jira-maven-plugin/authentication.html)
+- [Release notes](https://schrepfler.github.io/jira-maven-plugin/release-notes.html)
+- [With the Maven Release Plugin](https://schrepfler.github.io/jira-maven-plugin/release-plugin.html)
+- [Goals](https://schrepfler.github.io/jira-maven-plugin/plugin-info.html)

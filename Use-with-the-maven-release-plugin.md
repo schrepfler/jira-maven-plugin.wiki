@@ -1,3 +1,5 @@
+> **Outdated:** this page describes 0.9.x. The current documentation is at <https://schrepfler.github.io/jira-maven-plugin/>.
+
 One of the more useful automation functions that can be achieved with the jira-maven-plugin is the automation
 of the creation of new unreleased versions and the releasing of existing versions of a jira project when used
 in conjunction with the maven-release-plugin.

@@ -1,3 +1,5 @@
+> **Outdated:** this page describes 0.9.x. The current documentation is at <https://schrepfler.github.io/jira-maven-plugin/>.
+
 Formatting classes can now be authored by you in order to generate release notes which contain the information appropriate to
 your organisation's needs.
 

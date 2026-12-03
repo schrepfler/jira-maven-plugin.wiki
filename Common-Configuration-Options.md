@@ -1,3 +1,5 @@
+> **Outdated:** this page describes 0.9.x. The current documentation is at <https://schrepfler.github.io/jira-maven-plugin/>.
+
 The following options are common across all of the [[goals|3. Goals]] supported by the jira-maven-plugin. These can be used in the `<configuration>` section of the plugin:
 
 | Parameter | Description |

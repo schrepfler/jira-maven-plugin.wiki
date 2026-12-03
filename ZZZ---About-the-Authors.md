@@ -1,3 +1,5 @@
+> **Outdated:** this page describes 0.9.x. The current documentation is at <https://schrepfler.github.io/jira-maven-plugin/>.
+
 This plugin is maintained and developed by:
 
 * [Srepfler Srdan](https://github.com/schrepfler)
